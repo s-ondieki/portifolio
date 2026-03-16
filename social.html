@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Availability | My Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <style>
+      .social-section {
+        min-height: 100vh;
+        padding: 8rem 5% 4rem;
+        max-width: 1100px;
+        margin: 0 auto;
+        border-radius: 18px;
+        background: rgba(31, 27, 60, 0.58);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 18px 42px rgba(14, 13, 26, 0.4);
+      }
+
+      .social-header {
+        max-width: 760px;
+        margin: 0 auto 2rem;
+        text-align: center;
+      }
+
+      .social-header h1 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin-bottom: 0.75rem;
+        color: #ffffff;
+      }
+
+      .social-header p {
+        color: #f1efff;
+      }
+
+      .availability-note {
+        max-width: 760px;
+        margin: 0 auto 2.25rem;
+        padding: 0.9rem 1rem;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: var(--radius);
+        color: #f3f0ff;
+        font-size: 0.95rem;
+      }
+
+      .social-highlights {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 0.9rem;
+        max-width: 980px;
+        margin: 0 auto 1.5rem;
+      }
+
+      .highlight-item {
+        background: rgba(255, 255, 255, 0.11);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 12px;
+        padding: 0.8rem 0.9rem;
+      }
+
+      .highlight-label {
+        display: block;
+        font-size: 0.78rem;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        color: #cdc8f5;
+        margin-bottom: 0.2rem;
+        font-weight: 700;
+      }
+
+      .highlight-value {
+        color: #ffffff;
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+
+      .social-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1rem;
+        max-width: 980px;
+        margin: 0 auto;
+      }
+
+      .social-card {
+        background: rgba(255, 255, 255, 0.93);
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: var(--radius);
+        padding: 1rem;
+        box-shadow: var(--shadow);
+      }
+
+      .social-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 0.75rem;
+      }
+
+      .social-name {
+        font-size: 1.1rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .app-icon {
+        width: 1.1rem;
+        height: 1.1rem;
+        flex-shrink: 0;
+      }
+
+      .status-pill {
+        border-radius: 999px;
+        padding: 0.25rem 0.55rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+      }
+
+      .status-active {
+        background: #e6f9ef;
+        color: #1a7a45;
+        border: 1px solid #a8e6c3;
+      }
+
+      .status-limited {
+        background: #fff7e6;
+        color: #a16207;
+        border: 1px solid #f6d48f;
+      }
+
+      .status-rare {
+        background: #eef2ff;
+        color: #4338ca;
+        border: 1px solid #c7d2fe;
+      }
+
+      .social-handle {
+        font-size: 0.95rem;
+        color: var(--text-muted);
+        margin-bottom: 0.75rem;
+      }
+
+      .social-details {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        margin-bottom: 1rem;
+      }
+
+      .social-actions {
+        display: flex;
+        gap: 0.6rem;
+        flex-wrap: wrap;
+      }
+
+      .availability-legend {
+        max-width: 980px;
+        margin: 1.3rem auto 0;
+        color: #f1efff;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 768px) {
+        .social-section {
+          padding: 7rem 1rem 3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">SIMON ONDIEKI</div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="social.html">Social</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </nav>
+
+    <section class="social-section">
+      <div class="social-header">
+        <h1>Social Media Availability</h1>
+        <p>Best places to reach me and when I am usually active.</p>
+      </div>
+
+      <p class="availability-note">
+        Quick response window: weekdays 8:00 AM to 7:00 PM (EAT). For project inquiries, LinkedIn and Email are preferred.
+      </p>
+
+      <div class="social-highlights">
+        <div class="highlight-item">
+          <span class="highlight-label">Preferred For Work</span>
+          <span class="highlight-value">LinkedIn, GitHub, and Email (simon@gmail.com)</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">Fastest Replies</span>
+          <span class="highlight-value">LinkedIn and X, typically same day</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-label">Timezone</span>
+          <span class="highlight-value">East Africa Time (UTC+3)</span>
+        </div>
+      </div>
+
+      <div class="social-grid">
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email logo" loading="lazy" />
+              Email
+            </h2>
+            <span class="status-pill status-active">Active</span>
+          </div>
+          <p class="social-handle">simon@gmail.com</p>
+          <p class="social-details">Best for project briefs, proposals, and formal communication. Usually answered within 24 hours.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-primary" href="mailto:simon@gmail.com?subject=Portfolio%20Inquiry">Email Me</a>
+          </div>
+        </article>
+
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn logo" loading="lazy" />
+              LinkedIn
+            </h2>
+            <span class="status-pill status-active">Active</span>
+          </div>
+          <p class="social-handle">linkedin.com/in/simon</p>
+          <p class="social-details">Best for professional networking, collaboration, and job-related conversations.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-primary" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">Open Profile</a>
+          </div>
+        </article>
+
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/github/181717" alt="GitHub logo" loading="lazy" />
+              GitHub
+            </h2>
+            <span class="status-pill status-active">Active</span>
+          </div>
+          <p class="social-handle">github.com/s-ondieki</p>
+          <p class="social-details">Code repositories, open-source contributions, and technical discussions.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-primary" href="https://github.com/s-ondieki" target="_blank" rel="noopener noreferrer">View Projects</a>
+          </div>
+        </article>
+
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/x/000000" alt="X logo" loading="lazy" />
+              X / Twitter
+            </h2>
+            <span class="status-pill status-active">Active</span>
+          </div>
+          <p class="social-handle">x.com/simon</p>
+          <p class="social-details">Short updates, developer content, and occasional community interactions.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-primary" href="https://x.com/dean_823" target="_blank" rel="noopener noreferrer">Follow</a>
+          </div>
+        </article>
+
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram logo" loading="lazy" />
+              Instagram
+            </h2>
+            <span class="status-pill status-active">Active</span>
+          </div>
+          <p class="social-handle">instagram.com/simon</p>
+          <p class="social-details">Personal moments and creative snapshots. Responses may take longer here.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-primary" href="https://www.instagram.com/dean_cole5/" target="_blank" rel="noopener noreferrer">Visit</a>
+          </div>
+        </article>
+
+        <article class="social-card">
+          <div class="social-top">
+            <h2 class="social-name">
+              <img class="app-icon" src="https://cdn.simpleicons.org/twitch/9146FF" alt="Twitch logo" loading="lazy" />
+              Twitch
+            </h2>
+            <span class="status-pill status-rare">Rare</span>
+          </div>
+          <p class="social-handle">twitch.tv/simon</p>
+          <p class="social-details">Livestreams and occasional gaming or build sessions. Replies are not guaranteed.</p>
+          <div class="social-actions">
+            <a class="btn btn-small btn-outline" href="https://twitch.tv" target="_blank" rel="noopener noreferrer">Watch</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="availability-legend">Status legend: Active = same-day replies, Limited = within 24-48 hours, Rare = best-effort responses.</p>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 SIMON ONDIEKI. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

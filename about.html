@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | My Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <style>
+      .about-section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8rem 5% 4rem;
+        gap: 4rem;
+        flex-wrap: wrap;
+        max-width: 1040px;
+        margin: 0 auto;
+        border-radius: 18px;
+        background: rgba(31, 27, 60, 0.58);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 18px 42px rgba(14, 13, 26, 0.4);
+      }
+      .about-image img {
+        width: 280px;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid rgba(255, 255, 255, 0.7);
+        box-shadow: var(--shadow);
+      }
+      .about-content {
+        max-width: 560px;
+      }
+      .about-content h1 {
+        font-size: clamp(2rem, 5vw, 3rem);
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+        color: #ffffff;
+      }
+      .about-content .subtitle {
+        color: #cfd3ff;
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-bottom: 1.2rem;
+      }
+      .about-content p {
+        color: #ece8ff;
+        margin-bottom: 1rem;
+        font-size: 1rem;
+      }
+      .about-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem 2rem;
+        margin: 1.5rem 0 2rem;
+        font-size: 0.95rem;
+      }
+      .about-details div {
+        background: rgba(255, 255, 255, 0.11);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 12px;
+        padding: 0.55rem 0.75rem;
+      }
+      .about-details span {
+        color: #ece8ff;
+      }
+      .about-details strong {
+        color: #ffffff;
+      }
+
+      @media (max-width: 768px) {
+        .about-section {
+          padding: 7rem 1rem 3rem;
+          gap: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="social.html">Social</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="about-image">
+        <img src="../assets/images/profile.jpg" alt="Profile Photo" />
+      </div>
+      <div class="about-content">
+        <h1>About Me</h1>
+        <p class="subtitle">Web Developer &amp; Designer</p>
+        <p>
+          Hi! I'm a passionate web developer with a love for creating beautiful,
+          functional, and user-centred digital experiences. I enjoy solving complex
+          problems and bringing creative ideas to life through clean code.
+        </p>
+        <p>
+          When I'm not coding, you'll find me exploring new technologies, contributing
+          to open-source projects, or enjoying the outdoors.
+        </p>
+
+        <div class="about-details">
+          <div><span>Name: </span><strong>SIMON ONDIEKI</strong></div>
+          <div><span>Location: </span><strong>Nairobi, Kenya</strong></div>
+          <div><span>Email: </span><strong>simon@gmail.com</strong></div>
+          <div><span>Available: </span><strong>Freelance / Full-time</strong></div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="../SIMON.pdf" class="btn btn-primary" download="SIMON.pdf">Download CV</a>
+          <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 SIMON ONDIEKI. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

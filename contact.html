@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <style>
+      .contact-section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 8rem 5% 4rem;
+      }
+
+      .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        width: 100%;
+        max-width: 960px;
+        padding: 2rem;
+        border-radius: 18px;
+        background: rgba(31, 27, 60, 0.58);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 18px 42px rgba(14, 13, 26, 0.4);
+      }
+
+      .contact-info h2 {
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+        font-weight: 800;
+        margin-bottom: 0.75rem;
+        color: #ffffff;
+      }
+
+      .contact-info p {
+        color: #ece8ff;
+        margin-bottom: 2rem;
+        font-size: 1rem;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+        font-size: 0.95rem;
+        color: #ece8ff;
+        background: rgba(255, 255, 255, 0.11);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 12px;
+        padding: 0.7rem 0.9rem;
+      }
+
+      .contact-item strong {
+        color: #ffffff;
+        min-width: 70px;
+      }
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 14px;
+        padding: 1.25rem;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+
+      .form-group label {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #f6f4ff;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        border-radius: var(--radius);
+        padding: 0.75rem 1rem;
+        color: var(--text);
+        font-size: 0.95rem;
+        font-family: inherit;
+        outline: none;
+        transition: border-color var(--transition);
+        resize: vertical;
+      }
+      .form-group input:focus,
+      .form-group textarea:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.2);
+      }
+
+      .form-group textarea {
+        min-height: 150px;
+      }
+
+      .form-status {
+        font-size: 0.9rem;
+        font-weight: 600;
+        display: none;
+        padding: 0.6rem 1rem;
+        border-radius: var(--radius);
+      }
+
+      .form-status.success { background: #e6f9ef; color: #1a7a45; display: block; border: 1px solid #a8e6c3; }
+      .form-status.error   { background: #fdecea; color: #b91c1c; display: block; border: 1px solid #f5b4b0; }
+
+      .contact-item a {
+        color: #cfd3ff;
+      }
+
+      .contact-item a:hover {
+        color: #ffffff;
+      }
+
+      @media (max-width: 768px) {
+        .contact-section {
+          padding: 7rem 5% 3rem;
+        }
+
+        .contact-wrapper {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+          padding: 1.25rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-logo">SIMON ONDIEKI</div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="social.html">Social</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-wrapper">
+        <!-- Info -->
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+          <p>
+            Have a project in mind, a question, or just want to say hello?
+            Feel free to send me a message and I'll get back to you as soon as possible.
+          </p>
+          <div class="contact-item">
+            <strong>Email:</strong>
+            <span>simon@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <strong>Location:</strong>
+            <span>Nairobi, Kenya</span>
+          </div>
+          <div class="contact-item">
+            <strong>GitHub:</strong>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">github.com/s-ondieki</a>
+          </div>
+          <div class="contact-item">
+            <strong>LinkedIn:</strong>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" style="color: var(--primary);">linkedin.com/in/simon ondieki</a>
+          </div>
+          <div class="hero-buttons">
+            <a href="../SIMON.pdf" class="btn btn-primary" download="SIMON.pdf">Download CV</a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <p class="form-status" id="formStatus"></p>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 SIMON ONDIEKI. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+      // Basic client-side form validation
+      const form = document.getElementById('contactForm');
+      const status = document.getElementById('formStatus');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name    = document.getElementById('name').value.trim();
+        const email   = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!name || !email || !message) {
+          status.textContent = 'Please fill in all required fields.';
+          status.className = 'form-status error';
+          return;
+        }
+
+        if (!emailPattern.test(email)) {
+          status.textContent = 'Please enter a valid email address.';
+          status.className = 'form-status error';
+          return;
+        }
+
+        // Replace with your own form submission logic (e.g. Formspree, EmailJS)
+        status.textContent = 'Message sent successfully! I\'ll be in touch soon.';
+        status.className = 'form-status success';
+        form.reset();
+      });
+    </script>
+  </body>
+</html>
